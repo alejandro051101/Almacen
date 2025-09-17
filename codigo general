@@ -1,0 +1,213 @@
+from varios import nuevoTema
+
+print("hola mundo")
+
+
+
+
+
+
+def nuevoTema(tema):
+print(f"======== {tema} =========")
+
+# ========= variables ==========
+print("========variables========)
+numero =6
+print("numero: ", temperatura)
+
+# str
+temperatura = 22.7
+print("temperatura: ", temperatura)
+nombre = ´"johana de paz"´
+
+
+
+
+
+
+"
+""
+# ========= variables ==========
+nuevoTema("variables")
+print("---------aritmeticos")
+numero1 = 20
+numero2 = 3
+print("numero1:", numero1)
+print("numero2:", numero2)
+print ("numero1 + numero2:", numero1 + numero2)
+print ("numero1 + numero2:", numero1 - numero2)
+print ("numero1 + numero2:", numero1 * numero2)
+print ("numero1 + numero2:", numero1 / numero2)
+print ("numero1 + numero2:", numero1 % numero2)
+print ("numero1 + numero2:", numero1 ** numero2)
+
+print("---------logicos")
+print (f"{numero1} > {numero2}: {numero1 > numero2}")
+print (f"{numero1} < {numero2}: {numero1 < numero2}")
+print (f"{numero1} >= {numero2}: {numero1 >= numero2}")
+print (f"{numero1} <= {numero2}: {numero1 <= numero2}")
+print (f"{numero1} == {numero2}: {numero1 == numero2}")
+
+
+
+# ========= variables ==========
+nuevoTema("variables")
+ frutas = ["kiwis, "manzanas", "melones", "limones", "piñas", "platano","naranjas"]
+print("frutas:", frutas)
+
+varios = [23,45.23, true, "adquiel", frutas]
+print("varios: ", varios)
+
+print("frutas[3]:", frutas[3])
+print("frutas[1:5]:", frutas[1:5])
+print("frutas[1:5:2]:", frutas[1:5:2])
+
+print("frutas[:4]:", frutas[:4])
+print("frutas[4:]:", frutas[4:])
+
+print("tamaño de la lista ´len(frutas)´: ", len(frutas))
+print("ultimo elemento de la lista ´frutas [len(frutas) - 1]´:",
+       frutas[len(frutas) - 1])
+print("ultimo elemento de la lista ´frutas[-1]´: ", frutas[-1])     
+print("penultimo elemento de la lista ´frutas[-2]´: ", frutas[-2])     
+print("antepenultimo elemento de la lista ´frutas[-3]´: ", frutas[-3])     
+
+print("agragando un elemento a la lista")
+print("frutas. append(´mangos´):", frutas.append(´mangos´))
+print("frutas. append(´arandanos´):", frutas.append(´arandanos´))
+print("frutas:", frutas)
+
+print("eliminando un elemento a la lista")
+print("frutas.remove(´kiwis´): ", frutas.remove(´kiwi´))
+print("frutas: ", frutas)
+
+print("ordenar la lista")
+print("frutas.sort(): ", frutas.sort())
+print("frutas: ", frutas)
+
+print("invertir la lista")
+print("frutas.reverse(): ", frutas.reverse())
+print("frutas: ", frutas)
+
+# ========= instrucciones de control ==========
+nuevoTema("instrucciones de control")
+print("---------for")
+for i in range(6):
+print(i)
+  print("-----")
+for i in range(3,6):
+print(i)
+print("-----")
+for i in range(3,6):
+print(i)
+
+print("----- con listas")
+for indice, frutas in enumerate(frutas):
+print(f"{indice}.- {frutas}")
+
+print("----- for de una sola linea")
+[print(fruta) for fruta in frutas]
+
+print("----- con en continue")
+for i in range (8):
+if i > 2 and i <5:
+continue
+print(i)
+
+print("----- con en break")
+for i in range (8):
+if i > 2:
+break
+print(i)
+
+print("========instrucciones de seleccion========")
+print("---------if-else")
+entrego_proyecto = True
+el_proecto_funciona = True
+calificacion = 30
+if calificacion < 70:
+print("El alumno aprobo:)")
+else:
+if entrego_proyecto and el_proyecto_funciona:
+print("puede que pase")
+else:
+print(f"El alumno esta reprobado su calificacion fue {calificacion} :(")
+
+valor = 0
+if not valor: 
+print("la condicion es falsa")
+
+if not 0:
+print ("la condicion es falsa con 0")
+
+if not False:
+print ("la condicion es falsa con False")
+
+if not None:
+print ("la condicion es falsa con None")
+
+if not []:
+print ("la condicion es falsa con lista vacia")
+
+print("======== Funciones========")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#nuevo tema
+
+persona = {
+    "nombre" : "José Luis",
+    "edad": 22,
+    "fuma": True,
+    "estatura": 1.80,
+    "hobies": ["Toma","Lee","Pintar"]
+}
+ print("persona: ", persona)
+
+ print("---Accediendo a los elementos de un diccionario ")
+ print("persona.get("nombre"): ", persona.get("nombre"))
+ # No ocupar esta forma de acceder a objetos
+ print("persona["nombre"]: "", persona["nombre"])
+
+ print("person.get("deporte"): `, persona.get("deporte"))
+ # No ocupar esta forma de acceder a objetos
+ # print('persona["deporte"]: ', persona["deporte"])
+
+ print("--Accediendo a las claves")
+ print('persona.keys(): ', personas.keys())
+
+  print("--Accediendo a los valores")
+ print('persona.values(): ', personas.values())
+
+  print("--Accediendo a elementos")
+ print('persona.items(): ', personas.items())
+
+print("---Accediendo a clave valor")
+ for clave, valor in persona.items():
+     print(f"{clave}:{valor}")
+
+
+print("---modificando valores")
+persona.undate(['nombre':;'pancho'])
+print(persona)
+
+print("---obtener valor de la clave")
+result= persona.pop('nombre')
+print(rrsultado)
+print(persona)
+
+print("---borrando contenido")
+persona.clear()
+print(persona)
